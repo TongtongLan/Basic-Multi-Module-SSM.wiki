@@ -119,9 +119,9 @@ ubuntu
 
 ## 本地用户登录
 
-创建用户ftpuser，并创建用户目录
+创建用户ftpuser，并创建用户目录，注意：此处若不创建用户目录，直接连接FTP服务器，会出现`500 OOPS: cannot change directory:/home/ftpuser`异常
 
-`useradd  -d  "/home/ftpuser"   -m   -s "/bin/bash" ftpuser`
+`useradd  -d  "/home/ftpuser"   -m   -s "/bin/bash" ftpuser`  
 
 设置用户只能ftp不能登入
 
